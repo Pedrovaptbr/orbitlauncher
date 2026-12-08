@@ -3,3 +3,4 @@ locale/
 *.shell-extension.zip
 .idea/
 .venv/
+dist/

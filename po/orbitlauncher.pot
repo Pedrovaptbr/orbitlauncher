@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Orbit Launcher\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 21:20-0300\n"
+"POT-Creation-Date: 2026-12-07 21:41-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,152 +17,240 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: prefs.js:26
+#: prefs.js:52
 msgid "General"
 msgstr ""
 
-#: prefs.js:31
+#: prefs.js:57
 msgid "Shortcut"
 msgstr ""
 
-#: prefs.js:33
+#: prefs.js:59
 msgid "Examples: <Super>z, <Control><Alt>r, <Super>space. Press Enter to save."
 msgstr ""
 
-#: prefs.js:36
+#: prefs.js:62
 msgid "Shortcut that opens the launcher"
 msgstr ""
 
-#: prefs.js:53
+#: prefs.js:79 prefs.js:119
 msgid "Categories"
 msgstr ""
 
-#: prefs.js:55 lib/categories.js:107
+#: prefs.js:81 prefs.js:123 prefs.js:131 lib/categories.js:109
 msgid "Sound"
 msgstr ""
 
-#: prefs.js:55
+#: prefs.js:81
 msgid "Output device, volume and microphone"
 msgstr ""
 
-#: prefs.js:56 lib/categories.js:109
+#: prefs.js:82 prefs.js:124 prefs.js:140 lib/categories.js:111
 msgid "Screen"
 msgstr ""
 
-#: prefs.js:56
+#: prefs.js:82
 msgid "Night light, dark style, screenshot and turn off the screen"
 msgstr ""
 
-#: prefs.js:57 lib/categories.js:111
+#: prefs.js:83 prefs.js:125 prefs.js:149 lib/categories.js:113
 msgid "System"
 msgstr ""
 
-#: prefs.js:57
+#: prefs.js:83
 msgid "Bluetooth, do not disturb and IP address"
 msgstr ""
 
-#: prefs.js:58 prefs.js:203 lib/categories.js:112
+#: prefs.js:84 prefs.js:126 prefs.js:491 lib/categories.js:114
 msgid "Commands"
 msgstr ""
 
-#: prefs.js:58
+#: prefs.js:84
 msgid "Your own commands, set in the Commands page"
 msgstr ""
 
-#: prefs.js:59 lib/categories.js:113
+#: prefs.js:85 prefs.js:127 prefs.js:157 lib/categories.js:115
 msgid "Power"
 msgstr ""
 
-#: prefs.js:59
+#: prefs.js:85
 msgid "Lock, suspend and shut down with a timer"
 msgstr ""
 
-#: prefs.js:60
+#: prefs.js:86
 msgid "System information"
 msgstr ""
 
-#: prefs.js:60
+#: prefs.js:86
 msgid "CPU, memory, temperature and battery below the rings"
 msgstr ""
 
-#: prefs.js:75
-msgid "Restore defaults"
-msgstr ""
-
-#: prefs.js:79
-msgid "Appearance"
-msgstr ""
-
-#: prefs.js:81
-msgid "Sound effect"
-msgstr ""
-
-#: prefs.js:81
-msgid "A short click when the ring turns"
-msgstr ""
-
-#: prefs.js:89
-msgid "Text color"
+#: prefs.js:102
+msgid "Restore order"
 msgstr ""
 
 #: prefs.js:107
-msgid "Font"
+msgid "Order"
 msgstr ""
 
-#: prefs.js:111
-msgid "Outline"
+#: prefs.js:108
+msgid "Each ring seen from above. Drag an item to another place to change the order, or click one to make it the first one shown."
 msgstr ""
 
-#: prefs.js:111
-msgid "A line around the text and icons"
+#: prefs.js:133 lib/categories.js:21
+msgid "Output device"
 msgstr ""
 
-#: prefs.js:115
-msgid "Outline color"
+#: prefs.js:134 lib/categories.js:23
+msgid "Volume up"
 msgstr ""
 
-#: prefs.js:128
-msgid "Sound file"
+#: prefs.js:135 lib/categories.js:25
+msgid "Volume down"
 msgstr ""
 
-#: prefs.js:133
-msgid "Default click"
+#: prefs.js:136 lib/categories.js:27
+msgid "Mute microphone"
 msgstr ""
 
-#: prefs.js:149 prefs.js:155
-msgid "Choose a sound"
+#: prefs.js:142 lib/categories.js:33
+msgid "Night light"
 msgstr ""
 
-#: prefs.js:150
-msgid "Sound files"
+#: prefs.js:143 lib/categories.js:36
+msgid "Dark style"
+msgstr ""
+
+#: prefs.js:144 lib/categories.js:39
+msgid "Screenshot"
+msgstr ""
+
+#: prefs.js:145 lib/categories.js:41
+msgid "Turn off screen"
+msgstr ""
+
+#: prefs.js:151 lib/categories.js:47
+msgid "Bluetooth"
+msgstr ""
+
+#: prefs.js:152 lib/categories.js:50
+msgid "Do not disturb"
+msgstr ""
+
+#: prefs.js:153 lib/categories.js:53
+msgid "Show IP address"
+msgstr ""
+
+#: prefs.js:159 lib/categories.js:90
+msgid "Lock screen"
+msgstr ""
+
+#: prefs.js:160 lib/categories.js:92
+msgid "Suspend"
+msgstr ""
+
+#: prefs.js:161 lib/categories.js:94
+msgid "Shut down in…"
 msgstr ""
 
 #: prefs.js:167
+msgid "Ring"
+msgstr ""
+
+#: prefs.js:214
+msgid "Front: what you see first"
+msgstr ""
+
+#: prefs.js:231
+msgid "Back is always the last one"
+msgstr ""
+
+#: prefs.js:242 lib/categories.js:16 lib/categories.js:85
+msgid "Back"
+msgstr ""
+
+#: prefs.js:276
+msgid "Start"
+msgstr ""
+
+#: prefs.js:363
+msgid "Restore defaults"
+msgstr ""
+
+#: prefs.js:367
+msgid "Appearance"
+msgstr ""
+
+#: prefs.js:369
+msgid "Sound effect"
+msgstr ""
+
+#: prefs.js:369
+msgid "A short click when the ring turns"
+msgstr ""
+
+#: prefs.js:377
+msgid "Text color"
+msgstr ""
+
+#: prefs.js:395
+msgid "Font"
+msgstr ""
+
+#: prefs.js:399
+msgid "Outline"
+msgstr ""
+
+#: prefs.js:399
+msgid "A line around the text and icons"
+msgstr ""
+
+#: prefs.js:403
+msgid "Outline color"
+msgstr ""
+
+#: prefs.js:416
+msgid "Sound file"
+msgstr ""
+
+#: prefs.js:421
+msgid "Default click"
+msgstr ""
+
+#: prefs.js:437 prefs.js:443
+msgid "Choose a sound"
+msgstr ""
+
+#: prefs.js:438
+msgid "Sound files"
+msgstr ""
+
+#: prefs.js:455
 msgid "Play"
 msgstr ""
 
-#: prefs.js:174
+#: prefs.js:462
 msgid "Use the default click"
 msgstr ""
 
-#: prefs.js:209
+#: prefs.js:497
 #, javascript-format
 msgid "Command %d"
 msgstr ""
 
-#: prefs.js:211
+#: prefs.js:499
 msgid "Empty commands are not shown. Examples: ssh user@server, htop, firefox"
 msgstr ""
 
-#: prefs.js:215
+#: prefs.js:503
 msgid "Name"
 msgstr ""
 
-#: prefs.js:217
+#: prefs.js:505
 msgid "Command"
 msgstr ""
 
-#: prefs.js:219
+#: prefs.js:507
 msgid "Run in a terminal"
 msgstr ""
 
@@ -205,147 +293,87 @@ msgstr ""
 msgid "Could not run: %s"
 msgstr ""
 
-#: lib/categories.js:12 lib/categories.js:27
+#: lib/categories.js:14 lib/categories.js:29
 msgid "On"
 msgstr ""
 
-#: lib/categories.js:12
+#: lib/categories.js:14
 msgid "Off"
 msgstr ""
 
-#: lib/categories.js:14 lib/categories.js:83
-msgid "Back"
-msgstr ""
-
-#: lib/categories.js:15
+#: lib/categories.js:17
 msgid "back to the categories"
 msgstr ""
 
-#: lib/categories.js:19
-msgid "Output device"
-msgstr ""
-
-#: lib/categories.js:21
-msgid "Volume up"
-msgstr ""
-
-#: lib/categories.js:23
-msgid "Volume down"
-msgstr ""
-
-#: lib/categories.js:25
-msgid "Mute microphone"
-msgstr ""
-
-#: lib/categories.js:27
+#: lib/categories.js:29
 msgid "Muted"
 msgstr ""
 
-#: lib/categories.js:31
-msgid "Night light"
-msgstr ""
-
-#: lib/categories.js:34
-msgid "Dark style"
-msgstr ""
-
-#: lib/categories.js:36
+#: lib/categories.js:38
 msgid "Dark"
 msgstr ""
 
-#: lib/categories.js:36
+#: lib/categories.js:38
 msgid "Light"
 msgstr ""
 
-#: lib/categories.js:37
-msgid "Screenshot"
-msgstr ""
-
-#: lib/categories.js:38
+#: lib/categories.js:40
 msgid "opens the screenshot tool"
 msgstr ""
 
-#: lib/categories.js:39
-msgid "Turn off screen"
-msgstr ""
-
-#: lib/categories.js:41
+#: lib/categories.js:43
 msgid "move the mouse to turn it back on"
 msgstr ""
 
-#: lib/categories.js:45
-msgid "Bluetooth"
-msgstr ""
-
-#: lib/categories.js:48
-msgid "Do not disturb"
-msgstr ""
-
-#: lib/categories.js:51
-msgid "Show IP address"
-msgstr ""
-
-#: lib/categories.js:53
+#: lib/categories.js:55
 msgid "press Enter to see it"
 msgstr ""
 
-#: lib/categories.js:71
+#: lib/categories.js:73
 msgid "Shut down in 15 minutes"
 msgstr ""
 
-#: lib/categories.js:72
+#: lib/categories.js:74
 msgid "Shut down in 30 minutes"
 msgstr ""
 
-#: lib/categories.js:73
+#: lib/categories.js:75
 msgid "Shut down in 1 hour"
 msgstr ""
 
-#: lib/categories.js:74
+#: lib/categories.js:76
 msgid "Shut down in 2 hours"
 msgstr ""
 
-#: lib/categories.js:81
+#: lib/categories.js:83
 msgid "Cancel shutdown"
 msgstr ""
 
-#: lib/categories.js:84
+#: lib/categories.js:86
 msgid "back to Power"
 msgstr ""
 
-#: lib/categories.js:88
-msgid "Lock screen"
-msgstr ""
-
-#: lib/categories.js:89
+#: lib/categories.js:91
 msgid "asks for your password to come back"
 msgstr ""
 
-#: lib/categories.js:90
-msgid "Suspend"
-msgstr ""
-
-#: lib/categories.js:91
+#: lib/categories.js:93
 msgid "press the power button to wake up"
 msgstr ""
 
-#: lib/categories.js:92
-msgid "Shut down in…"
-msgstr ""
-
-#: lib/categories.js:117
+#: lib/categories.js:121
 msgid "Nothing enabled"
 msgstr ""
 
-#: lib/categories.js:118
+#: lib/categories.js:122
 msgid "enable some categories in the extension settings"
 msgstr ""
 
-#: lib/launcher.js:151
+#: lib/launcher.js:153
 msgid "← → rotate  ·  Enter open  ·  Esc close"
 msgstr ""
 
-#: lib/launcher.js:152
+#: lib/launcher.js:154
 msgid "← → rotate  ·  Enter choose  ·  ↑ or Esc back"
 msgstr ""
 

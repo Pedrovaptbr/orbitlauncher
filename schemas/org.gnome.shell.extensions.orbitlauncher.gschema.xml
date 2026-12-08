@@ -11,6 +11,26 @@
     <key name="show-system" type="b"><default>true</default><summary>Show the System category</summary></key>
     <key name="show-commands" type="b"><default>true</default><summary>Show the Commands category</summary></key>
     <key name="show-power" type="b"><default>true</default><summary>Show the Power category</summary></key>
+    <key name="category-order" type="as">
+      <default>['sound', 'screen', 'system', 'commands', 'power']</default>
+      <summary>Order of the categories in the top ring; the first one is in front when it opens</summary>
+    </key>
+    <key name="sound-order" type="as">
+      <default>['output', 'volume-up', 'volume-down', 'mic']</default>
+      <summary>Order of the items in the Sound ring</summary>
+    </key>
+    <key name="screen-order" type="as">
+      <default>['night-light', 'dark-style', 'screenshot', 'blank']</default>
+      <summary>Order of the items in the Screen ring</summary>
+    </key>
+    <key name="system-order" type="as">
+      <default>['bluetooth', 'dnd', 'ip']</default>
+      <summary>Order of the items in the System ring</summary>
+    </key>
+    <key name="power-order" type="as">
+      <default>['lock', 'suspend', 'timer']</default>
+      <summary>Order of the items in the Power ring</summary>
+    </key>
     <key name="show-info" type="b"><default>true</default><summary>Show CPU, memory, temperature and battery</summary></key>
 
     <key name="sound" type="b"><default>true</default><summary>Play a click when the ring turns</summary></key>

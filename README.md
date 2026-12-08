@@ -39,6 +39,7 @@ extension.js        enable/disable and the keyboard shortcut
 prefs.js            preferences window
 lib/actions.js      what each item does (sound, screen, system, power, commands)
 lib/categories.js   the categories and items shown in the rings
+lib/order.js        the order of the categories and items in the rings
 lib/launcher.js     the open launcher: layer, keyboard, mouse, the two rings
 lib/ring.js         one 3D ring (position, scale, depth order)
 lib/look.js         colors, font and outlined text

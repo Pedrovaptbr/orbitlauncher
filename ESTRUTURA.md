@@ -18,6 +18,7 @@ Gnome Extension/
 │   ├── launcher.js     a roleta aberta: tela, teclado, mouse e os dois anéis
 │   ├── ring.js         um anel 3D: posição, tamanho e quem fica na frente
 │   ├── categories.js   as 5 categorias e os itens de cada uma
+│   ├── order.js        a ordem das categorias e dos itens nos anéis (usada também nas configurações)
 │   ├── actions.js      o que cada item faz (som, tela, sistema, energia, comandos)
 │   ├── look.js         cores, fonte e o texto com contorno
 │   ├── systemInfo.js   CPU, memória, temperatura e bateria

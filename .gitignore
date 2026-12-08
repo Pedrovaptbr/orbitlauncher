@@ -4,3 +4,9 @@ locale/
 .idea/
 .venv/
 dist/
+
+# Claude Code
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json

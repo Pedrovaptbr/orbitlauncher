@@ -1,0 +1,31 @@
+/* SPDX-License-Identifier: GPL-2.0-or-later */
+
+.orbit-item {
+  background-color: rgba(10, 10, 16, 0.40);
+  border-radius: 999px;
+  border: 2px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 0 0 2px black;
+  color: white;
+}
+.orbit-item.active { background-color: rgba(53, 132, 228, 0.50); }
+.orbit-item.selected {
+  background-color: rgba(255, 255, 255, 0.26);
+  border-color: rgba(255, 255, 255, 0.95);
+}
+.orbit-item.selected.active { background-color: rgba(53, 132, 228, 0.80); }
+
+.orbit-icon {
+  color: white;
+  icon-shadow: 0 0 3px black;
+}
+
+.orbit-title    { font-size: 24px; font-weight: 800; color: white; }
+.orbit-subtitle { font-size: 14px; color: white; }
+.orbit-info     { font-size: 12px; font-family: monospace; color: white; }
+.orbit-hint     { font-size: 10px; color: #dddddd; }
+
+/* black copies behind the text form its outline */
+.orbit-title.orbit-outline,
+.orbit-subtitle.orbit-outline,
+.orbit-info.orbit-outline,
+.orbit-hint.orbit-outline { color: black; }

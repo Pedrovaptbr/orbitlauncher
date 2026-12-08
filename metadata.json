@@ -1,0 +1,12 @@
+{
+  "uuid": "orbitlauncher@pedrovaptbr.github.io",
+  "name": "Orbit Launcher",
+  "description": "A quick-actions launcher shown as 3D rings.\n\nPress Super+Z, rotate with the arrow keys, the mouse wheel or by dragging, and choose with Enter or a click. The top ring holds the categories and choosing one opens a second ring below it:\n* Sound: output device, volume and microphone\n* Screen: night light, dark style, screenshot and turn off the screen\n* System: Bluetooth, do not disturb and IP address\n* Commands: up to four commands of your own\n* Power: lock, suspend and shut down with a timer\n\nThe shortcut, the categories and the commands can be changed in the preferences. Available in English and Brazilian Portuguese.",
+  "shell-version": [
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.orbitlauncher",
+  "gettext-domain": "orbitlauncher@pedrovaptbr.github.io",
+  "version-name": "1.0",
+  "url": "https://github.com/Pedrovaptbr/orbitlauncher"
+}

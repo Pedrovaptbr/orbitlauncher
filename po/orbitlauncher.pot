@@ -1,0 +1,355 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Orbit Launcher package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Orbit Launcher\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07 21:20-0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: prefs.js:26
+msgid "General"
+msgstr ""
+
+#: prefs.js:31
+msgid "Shortcut"
+msgstr ""
+
+#: prefs.js:33
+msgid "Examples: <Super>z, <Control><Alt>r, <Super>space. Press Enter to save."
+msgstr ""
+
+#: prefs.js:36
+msgid "Shortcut that opens the launcher"
+msgstr ""
+
+#: prefs.js:53
+msgid "Categories"
+msgstr ""
+
+#: prefs.js:55 lib/categories.js:107
+msgid "Sound"
+msgstr ""
+
+#: prefs.js:55
+msgid "Output device, volume and microphone"
+msgstr ""
+
+#: prefs.js:56 lib/categories.js:109
+msgid "Screen"
+msgstr ""
+
+#: prefs.js:56
+msgid "Night light, dark style, screenshot and turn off the screen"
+msgstr ""
+
+#: prefs.js:57 lib/categories.js:111
+msgid "System"
+msgstr ""
+
+#: prefs.js:57
+msgid "Bluetooth, do not disturb and IP address"
+msgstr ""
+
+#: prefs.js:58 prefs.js:203 lib/categories.js:112
+msgid "Commands"
+msgstr ""
+
+#: prefs.js:58
+msgid "Your own commands, set in the Commands page"
+msgstr ""
+
+#: prefs.js:59 lib/categories.js:113
+msgid "Power"
+msgstr ""
+
+#: prefs.js:59
+msgid "Lock, suspend and shut down with a timer"
+msgstr ""
+
+#: prefs.js:60
+msgid "System information"
+msgstr ""
+
+#: prefs.js:60
+msgid "CPU, memory, temperature and battery below the rings"
+msgstr ""
+
+#: prefs.js:75
+msgid "Restore defaults"
+msgstr ""
+
+#: prefs.js:79
+msgid "Appearance"
+msgstr ""
+
+#: prefs.js:81
+msgid "Sound effect"
+msgstr ""
+
+#: prefs.js:81
+msgid "A short click when the ring turns"
+msgstr ""
+
+#: prefs.js:89
+msgid "Text color"
+msgstr ""
+
+#: prefs.js:107
+msgid "Font"
+msgstr ""
+
+#: prefs.js:111
+msgid "Outline"
+msgstr ""
+
+#: prefs.js:111
+msgid "A line around the text and icons"
+msgstr ""
+
+#: prefs.js:115
+msgid "Outline color"
+msgstr ""
+
+#: prefs.js:128
+msgid "Sound file"
+msgstr ""
+
+#: prefs.js:133
+msgid "Default click"
+msgstr ""
+
+#: prefs.js:149 prefs.js:155
+msgid "Choose a sound"
+msgstr ""
+
+#: prefs.js:150
+msgid "Sound files"
+msgstr ""
+
+#: prefs.js:167
+msgid "Play"
+msgstr ""
+
+#: prefs.js:174
+msgid "Use the default click"
+msgstr ""
+
+#: prefs.js:209
+#, javascript-format
+msgid "Command %d"
+msgstr ""
+
+#: prefs.js:211
+msgid "Empty commands are not shown. Examples: ssh user@server, htop, firefox"
+msgstr ""
+
+#: prefs.js:215
+msgid "Name"
+msgstr ""
+
+#: prefs.js:217
+msgid "Command"
+msgstr ""
+
+#: prefs.js:219
+msgid "Run in a terminal"
+msgstr ""
+
+#: lib/actions.js:99
+msgid "Click"
+msgstr ""
+
+#: lib/actions.js:122
+#, javascript-format
+msgid "%d%% (muted)"
+msgstr ""
+
+#: lib/actions.js:213 lib/actions.js:216
+msgid "no network"
+msgstr ""
+
+#: lib/actions.js:246
+msgid "nothing scheduled"
+msgstr ""
+
+#: lib/actions.js:248
+#, javascript-format
+msgid "shuts down at %s"
+msgstr ""
+
+#: lib/actions.js:261 lib/actions.js:274 lib/actions.js:285
+msgid "Orbit Launcher"
+msgstr ""
+
+#: lib/actions.js:261
+msgid "Could not schedule the shutdown."
+msgstr ""
+
+#: lib/actions.js:274
+msgid "No terminal was found."
+msgstr ""
+
+#: lib/actions.js:285
+#, javascript-format
+msgid "Could not run: %s"
+msgstr ""
+
+#: lib/categories.js:12 lib/categories.js:27
+msgid "On"
+msgstr ""
+
+#: lib/categories.js:12
+msgid "Off"
+msgstr ""
+
+#: lib/categories.js:14 lib/categories.js:83
+msgid "Back"
+msgstr ""
+
+#: lib/categories.js:15
+msgid "back to the categories"
+msgstr ""
+
+#: lib/categories.js:19
+msgid "Output device"
+msgstr ""
+
+#: lib/categories.js:21
+msgid "Volume up"
+msgstr ""
+
+#: lib/categories.js:23
+msgid "Volume down"
+msgstr ""
+
+#: lib/categories.js:25
+msgid "Mute microphone"
+msgstr ""
+
+#: lib/categories.js:27
+msgid "Muted"
+msgstr ""
+
+#: lib/categories.js:31
+msgid "Night light"
+msgstr ""
+
+#: lib/categories.js:34
+msgid "Dark style"
+msgstr ""
+
+#: lib/categories.js:36
+msgid "Dark"
+msgstr ""
+
+#: lib/categories.js:36
+msgid "Light"
+msgstr ""
+
+#: lib/categories.js:37
+msgid "Screenshot"
+msgstr ""
+
+#: lib/categories.js:38
+msgid "opens the screenshot tool"
+msgstr ""
+
+#: lib/categories.js:39
+msgid "Turn off screen"
+msgstr ""
+
+#: lib/categories.js:41
+msgid "move the mouse to turn it back on"
+msgstr ""
+
+#: lib/categories.js:45
+msgid "Bluetooth"
+msgstr ""
+
+#: lib/categories.js:48
+msgid "Do not disturb"
+msgstr ""
+
+#: lib/categories.js:51
+msgid "Show IP address"
+msgstr ""
+
+#: lib/categories.js:53
+msgid "press Enter to see it"
+msgstr ""
+
+#: lib/categories.js:71
+msgid "Shut down in 15 minutes"
+msgstr ""
+
+#: lib/categories.js:72
+msgid "Shut down in 30 minutes"
+msgstr ""
+
+#: lib/categories.js:73
+msgid "Shut down in 1 hour"
+msgstr ""
+
+#: lib/categories.js:74
+msgid "Shut down in 2 hours"
+msgstr ""
+
+#: lib/categories.js:81
+msgid "Cancel shutdown"
+msgstr ""
+
+#: lib/categories.js:84
+msgid "back to Power"
+msgstr ""
+
+#: lib/categories.js:88
+msgid "Lock screen"
+msgstr ""
+
+#: lib/categories.js:89
+msgid "asks for your password to come back"
+msgstr ""
+
+#: lib/categories.js:90
+msgid "Suspend"
+msgstr ""
+
+#: lib/categories.js:91
+msgid "press the power button to wake up"
+msgstr ""
+
+#: lib/categories.js:92
+msgid "Shut down in…"
+msgstr ""
+
+#: lib/categories.js:117
+msgid "Nothing enabled"
+msgstr ""
+
+#: lib/categories.js:118
+msgid "enable some categories in the extension settings"
+msgstr ""
+
+#: lib/launcher.js:151
+msgid "← → rotate  ·  Enter open  ·  Esc close"
+msgstr ""
+
+#: lib/launcher.js:152
+msgid "← → rotate  ·  Enter choose  ·  ↑ or Esc back"
+msgstr ""
+
+#: lib/systemInfo.js:64
+#, javascript-format
+msgid "Battery %s%%"
+msgstr ""

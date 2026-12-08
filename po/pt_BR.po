@@ -1,0 +1,353 @@
+# Brazilian Portuguese translation for Orbit Launcher.
+# SPDX-License-Identifier: GPL-2.0-or-later
+# pedrovaptbr, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Orbit Launcher\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07 21:03-0300\n"
+"PO-Revision-Date: 2026-12-07 20:15-0300\n"
+"Last-Translator: pedrovaptbr\n"
+"Language-Team: Brazilian Portuguese\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: prefs.js:26
+msgid "General"
+msgstr "Geral"
+
+#: prefs.js:31
+msgid "Shortcut"
+msgstr "Atalho"
+
+#: prefs.js:33
+msgid "Examples: <Super>z, <Control><Alt>r, <Super>space. Press Enter to save."
+msgstr "Exemplos: <Super>z, <Control><Alt>r, <Super>space. Aperte Enter para salvar."
+
+#: prefs.js:36
+msgid "Shortcut that opens the launcher"
+msgstr "Atalho que abre a roleta"
+
+#: prefs.js:53
+msgid "Categories"
+msgstr "Categorias"
+
+#: prefs.js:55 lib/categories.js:107
+msgid "Sound"
+msgstr "Som"
+
+#: prefs.js:55
+msgid "Output device, volume and microphone"
+msgstr "Saída de som, volume e microfone"
+
+#: prefs.js:56 lib/categories.js:109
+msgid "Screen"
+msgstr "Tela"
+
+#: prefs.js:56
+msgid "Night light, dark style, screenshot and turn off the screen"
+msgstr "Luz noturna, tema escuro, captura de tela e desligar a tela"
+
+#: prefs.js:57 lib/categories.js:111
+msgid "System"
+msgstr "Sistema"
+
+#: prefs.js:57
+msgid "Bluetooth, do not disturb and IP address"
+msgstr "Bluetooth, não perturbe e IP"
+
+#: prefs.js:58 prefs.js:203 lib/categories.js:112
+msgid "Commands"
+msgstr "Comandos"
+
+#: prefs.js:58
+msgid "Your own commands, set in the Commands page"
+msgstr "Seus próprios comandos, definidos na página Comandos"
+
+#: prefs.js:59 lib/categories.js:113
+msgid "Power"
+msgstr "Energia"
+
+#: prefs.js:59
+msgid "Lock, suspend and shut down with a timer"
+msgstr "Bloquear, suspender e desligar com timer"
+
+#: prefs.js:60
+msgid "System information"
+msgstr "Informações do sistema"
+
+#: prefs.js:60
+msgid "CPU, memory, temperature and battery below the rings"
+msgstr "CPU, memória, temperatura e bateria embaixo dos anéis"
+
+#: prefs.js:75
+msgid "Restore defaults"
+msgstr "Restaurar padrão"
+
+#: prefs.js:79
+msgid "Appearance"
+msgstr "Aparência"
+
+#: prefs.js:81
+msgid "Sound effect"
+msgstr "Efeito sonoro"
+
+#: prefs.js:81
+msgid "A short click when the ring turns"
+msgstr "Um clique curto quando o anel gira"
+
+#: prefs.js:89
+msgid "Text color"
+msgstr "Cor do texto"
+
+#: prefs.js:107
+msgid "Font"
+msgstr "Fonte"
+
+#: prefs.js:111
+msgid "Outline"
+msgstr "Contorno"
+
+#: prefs.js:111
+msgid "A line around the text and icons"
+msgstr "Uma linha em volta do texto e dos ícones"
+
+#: prefs.js:115
+msgid "Outline color"
+msgstr "Cor do contorno"
+
+#: prefs.js:128
+msgid "Sound file"
+msgstr "Arquivo de som"
+
+#: prefs.js:133
+msgid "Default click"
+msgstr "Clique padrão"
+
+#: prefs.js:149 prefs.js:155
+msgid "Choose a sound"
+msgstr "Escolher um som"
+
+#: prefs.js:150
+msgid "Sound files"
+msgstr "Arquivos de som"
+
+#: prefs.js:167
+msgid "Play"
+msgstr "Ouvir"
+
+#: prefs.js:174
+msgid "Use the default click"
+msgstr "Usar o clique padrão"
+
+#: prefs.js:209
+#, javascript-format
+msgid "Command %d"
+msgstr "Comando %d"
+
+#: prefs.js:211
+msgid "Empty commands are not shown. Examples: ssh user@server, htop, firefox"
+msgstr "Comandos vazios não aparecem. Exemplos: ssh usuario@servidor, htop, firefox"
+
+#: prefs.js:215
+msgid "Name"
+msgstr "Nome"
+
+#: prefs.js:217
+msgid "Command"
+msgstr "Comando"
+
+#: prefs.js:219
+msgid "Run in a terminal"
+msgstr "Abrir num terminal"
+
+#: lib/actions.js:99
+msgid "Click"
+msgstr "Clique"
+
+#: lib/actions.js:122
+#, javascript-format
+msgid "%d%% (muted)"
+msgstr "%d%% (mudo)"
+
+#: lib/actions.js:213 lib/actions.js:216
+msgid "no network"
+msgstr "sem rede"
+
+#: lib/actions.js:246
+msgid "nothing scheduled"
+msgstr "nada agendado"
+
+#: lib/actions.js:248
+#, javascript-format
+msgid "shuts down at %s"
+msgstr "desliga às %s"
+
+#: lib/actions.js:261 lib/actions.js:274 lib/actions.js:285
+msgid "Orbit Launcher"
+msgstr "Orbit Launcher"
+
+#: lib/actions.js:261
+msgid "Could not schedule the shutdown."
+msgstr "Não foi possível agendar o desligamento."
+
+#: lib/actions.js:274
+msgid "No terminal was found."
+msgstr "Nenhum terminal foi encontrado."
+
+#: lib/actions.js:285
+#, javascript-format
+msgid "Could not run: %s"
+msgstr "Não foi possível rodar: %s"
+
+#: lib/categories.js:12 lib/categories.js:27
+msgid "On"
+msgstr "Ligado"
+
+#: lib/categories.js:12
+msgid "Off"
+msgstr "Desligado"
+
+#: lib/categories.js:14 lib/categories.js:83
+msgid "Back"
+msgstr "Voltar"
+
+#: lib/categories.js:15
+msgid "back to the categories"
+msgstr "volta para as categorias"
+
+#: lib/categories.js:19
+msgid "Output device"
+msgstr "Saída de som"
+
+#: lib/categories.js:21
+msgid "Volume up"
+msgstr "Volume +"
+
+#: lib/categories.js:23
+msgid "Volume down"
+msgstr "Volume −"
+
+#: lib/categories.js:25
+msgid "Mute microphone"
+msgstr "Mutar microfone"
+
+#: lib/categories.js:27
+msgid "Muted"
+msgstr "Mudo"
+
+#: lib/categories.js:31
+msgid "Night light"
+msgstr "Luz noturna"
+
+#: lib/categories.js:34
+msgid "Dark style"
+msgstr "Tema escuro"
+
+#: lib/categories.js:36
+msgid "Dark"
+msgstr "Escuro"
+
+#: lib/categories.js:36
+msgid "Light"
+msgstr "Claro"
+
+#: lib/categories.js:37
+msgid "Screenshot"
+msgstr "Captura de tela"
+
+#: lib/categories.js:38
+msgid "opens the screenshot tool"
+msgstr "abre a ferramenta de captura"
+
+#: lib/categories.js:39
+msgid "Turn off screen"
+msgstr "Desligar tela"
+
+#: lib/categories.js:41
+msgid "move the mouse to turn it back on"
+msgstr "mexa o mouse para voltar"
+
+#: lib/categories.js:45
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: lib/categories.js:48
+msgid "Do not disturb"
+msgstr "Não perturbe"
+
+#: lib/categories.js:51
+msgid "Show IP address"
+msgstr "Mostrar IP"
+
+#: lib/categories.js:53
+msgid "press Enter to see it"
+msgstr "aperte Enter para ver"
+
+#: lib/categories.js:71
+msgid "Shut down in 15 minutes"
+msgstr "Desligar em 15 minutos"
+
+#: lib/categories.js:72
+msgid "Shut down in 30 minutes"
+msgstr "Desligar em 30 minutos"
+
+#: lib/categories.js:73
+msgid "Shut down in 1 hour"
+msgstr "Desligar em 1 hora"
+
+#: lib/categories.js:74
+msgid "Shut down in 2 hours"
+msgstr "Desligar em 2 horas"
+
+#: lib/categories.js:81
+msgid "Cancel shutdown"
+msgstr "Cancelar desligamento"
+
+#: lib/categories.js:84
+msgid "back to Power"
+msgstr "volta para Energia"
+
+#: lib/categories.js:88
+msgid "Lock screen"
+msgstr "Bloquear tela"
+
+#: lib/categories.js:89
+msgid "asks for your password to come back"
+msgstr "pede a senha para voltar"
+
+#: lib/categories.js:90
+msgid "Suspend"
+msgstr "Suspender"
+
+#: lib/categories.js:91
+msgid "press the power button to wake up"
+msgstr "aperte o botão de ligar para acordar"
+
+#: lib/categories.js:92
+msgid "Shut down in…"
+msgstr "Desligar em…"
+
+#: lib/categories.js:117
+msgid "Nothing enabled"
+msgstr "Nada ativado"
+
+#: lib/categories.js:118
+msgid "enable some categories in the extension settings"
+msgstr "ative categorias nas configurações da extensão"
+
+#: lib/launcher.js:151
+msgid "← → rotate  ·  Enter open  ·  Esc close"
+msgstr "← → girar  ·  Enter abrir  ·  Esc sair"
+
+#: lib/launcher.js:152
+msgid "← → rotate  ·  Enter choose  ·  ↑ or Esc back"
+msgstr "← → girar  ·  Enter escolher  ·  ↑ ou Esc voltar"
+
+#: lib/systemInfo.js:64
+#, javascript-format
+msgid "Battery %s%%"
+msgstr "Bateria %s%%"

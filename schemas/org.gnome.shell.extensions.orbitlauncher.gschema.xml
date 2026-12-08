@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.orbitlauncher" path="/org/gnome/shell/extensions/orbitlauncher/">
+    <key name="shortcut" type="as">
+      <default><![CDATA[['<Super>z']]]></default>
+      <summary>Shortcut that opens and closes the launcher</summary>
+    </key>
+
+    <key name="show-sound" type="b"><default>true</default><summary>Show the Sound category</summary></key>
+    <key name="show-screen" type="b"><default>true</default><summary>Show the Screen category</summary></key>
+    <key name="show-system" type="b"><default>true</default><summary>Show the System category</summary></key>
+    <key name="show-commands" type="b"><default>true</default><summary>Show the Commands category</summary></key>
+    <key name="show-power" type="b"><default>true</default><summary>Show the Power category</summary></key>
+    <key name="show-info" type="b"><default>true</default><summary>Show CPU, memory, temperature and battery</summary></key>
+
+    <key name="sound" type="b"><default>true</default><summary>Play a click when the ring turns</summary></key>
+    <key name="sound-file" type="s"><default>''</default><summary>Sound file for the click (empty uses the built-in click)</summary></key>
+    <key name="text-color" type="s"><default>'rgb(255,255,255)'</default><summary>Color of the text and icons</summary></key>
+    <key name="font-family" type="s"><default>''</default><summary>Font family of the text (empty uses the system font)</summary></key>
+    <key name="outline" type="b"><default>true</default><summary>Draw an outline around the text and icons</summary></key>
+    <key name="outline-color" type="s"><default>'rgb(0,0,0)'</default><summary>Color of the outline</summary></key>
+
+    <key name="command-1-name" type="s"><default>''</default><summary>Name of command 1</summary></key>
+    <key name="command-1-command" type="s"><default>''</default><summary>Command 1</summary></key>
+    <key name="command-1-terminal" type="b"><default>true</default><summary>Run command 1 in a terminal</summary></key>
+    <key name="command-2-name" type="s"><default>''</default><summary>Name of command 2</summary></key>
+    <key name="command-2-command" type="s"><default>''</default><summary>Command 2</summary></key>
+    <key name="command-2-terminal" type="b"><default>true</default><summary>Run command 2 in a terminal</summary></key>
+    <key name="command-3-name" type="s"><default>''</default><summary>Name of command 3</summary></key>
+    <key name="command-3-command" type="s"><default>''</default><summary>Command 3</summary></key>
+    <key name="command-3-terminal" type="b"><default>true</default><summary>Run command 3 in a terminal</summary></key>
+    <key name="command-4-name" type="s"><default>''</default><summary>Name of command 4</summary></key>
+    <key name="command-4-command" type="s"><default>''</default><summary>Command 4</summary></key>
+    <key name="command-4-terminal" type="b"><default>true</default><summary>Run command 4 in a terminal</summary></key>
+  </schema>
+</schemalist>
